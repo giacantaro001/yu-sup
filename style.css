@@ -134,5 +134,7 @@ a.note{display:inline-block}a.note:hover{color:#ffe736}
 @media(max-width:800px){.formulas-label.pick{font-size:24px}}
 @media(max-width:800px){.story-grid .comic{margin:24px -7vw 0;transform:none;border-left:0;border-right:0;box-shadow:0 7px 0 #111}.story-grid .comic img.wide{width:100%}.story-grid .comic figcaption{padding:10px;font-size:12px}}
 
-.formula.demo{background:#ffe736;box-shadow:7px 7px 0 #faf7ee}.formula.demo:hover{box-shadow:10px 10px 0 #faf7ee}
+.formula.demo{background:#fff;box-shadow:7px 7px 0 #faf7ee}.formula.demo:hover{box-shadow:10px 10px 0 #faf7ee}
 .formula.demo.light{background:#fff;box-shadow:7px 7px 0 #111}.formula.demo.light:hover{box-shadow:10px 10px 0 #111}
+.button.signup-now{align-self:stretch;justify-content:center;text-align:center;font-size:30px;padding:22px 24px}
+@media(max-width:600px){.button.signup-now{font-size:24px;padding:18px}}

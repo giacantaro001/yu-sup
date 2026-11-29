@@ -142,3 +142,8 @@ a.note{display:inline-block}a.note:hover{color:#ffe736}
 .cta-note.call-note{margin:-6px 0 8px}
 .cta-note.call-note{color:#55555b;margin:0}
 .cta-note.signup-note{color:#faf7ee;margin:-6px 0 8px;font-size:14px}
+.need-card{border:3px solid #ffe736;padding:22px 24px;color:#faf7ee}
+.need-label{font:12px monospace;letter-spacing:2px;color:#bbbbc3}.need-big{display:block;font:52px/1 Anton,Impact,sans-serif;color:#ffe736;margin:6px 0 10px}
+.need-card ul{list-style:none;padding:0;margin:0}.need-card li{padding:8px 0;border-top:1px solid #ffffff22;font-size:15px}.need-card li:before{content:'✓';color:#ffe736;font-weight:bold;margin-right:10px}
+.need-card p{font-size:13px;color:#bbbbc3;margin:12px 0 0}
+.path.start .formulas{margin-top:34px}

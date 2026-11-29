@@ -147,4 +147,3 @@ a.note{display:inline-block}a.note:hover{color:#ffe736}
 .need-card ul{list-style:none;padding:0;margin:0}.need-card li{padding:8px 0;border-top:1px solid #ffffff22;font-size:15px}.need-card li:before{content:'✓';color:#ffe736;font-weight:bold;margin-right:10px}
 .need-card p{font-size:13px;color:#bbbbc3;margin:12px 0 0}
 .path.start .formulas{margin-top:34px}
-.button.static{cursor:default;user-select:none}.button.static:hover{transform:none;box-shadow:6px 6px 0 #ef4da0}

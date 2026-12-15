@@ -157,3 +157,4 @@ a.note{display:inline-block}a.note:hover{color:#ffe736}
 .hero .hero-copy>p{font-size:21px;line-height:1.6;margin-top:22px;max-width:620px}@media(max-width:700px){.hero .hero-copy>p{font-size:18px}}
 @media(min-width:801px){nav{font-size:15.5px}nav .dd-btn{font-size:15.5px}#lang{font-size:15px}}@media(max-width:600px){.section-label.split{font-size:10px;letter-spacing:.5px}}
 .story-grid p{font-size:19px;line-height:1.6}@media(max-width:700px){.story-grid p{font-size:17px}}
+@media(max-width:700px){.br-desk{display:none}}

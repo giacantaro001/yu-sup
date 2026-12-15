@@ -149,3 +149,7 @@ a.note{display:inline-block}a.note:hover{color:#ffe736}
 .path.start .formulas{margin-top:34px}
 .button.static{cursor:default;user-select:none}.button.static:hover{transform:none;box-shadow:6px 6px 0 #ef4da0}
 .alt-contacts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:14px;font:13px monospace;color:#55555b}.alt-contacts a{display:inline-flex;align-items:center;gap:7px;color:#111;font-weight:bold;border-bottom:2px solid #18c7cc;padding-bottom:2px}.alt-contacts a:hover{border-color:#ef4da0}.alt-contacts .ico{width:16px;height:16px}
+
+.section-label.split{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;flex-wrap:wrap}
+@media(max-width:600px){.section-label.split{flex-wrap:nowrap;letter-spacing:1px}.section-label.split span:last-child{text-align:right}}
+.section-label.split span{white-space:nowrap}@media(max-width:380px){.section-label.split{font-size:10px;letter-spacing:.5px}}

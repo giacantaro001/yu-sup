@@ -153,3 +153,4 @@ a.note{display:inline-block}a.note:hover{color:#ffe736}
 .section-label.split{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;flex-wrap:wrap}
 @media(max-width:600px){.section-label.split{flex-wrap:nowrap;letter-spacing:1px}.section-label.split span:last-child{text-align:right}}
 .section-label.split span{white-space:nowrap}@media(max-width:380px){.section-label.split{font-size:10px;letter-spacing:.5px}}
+.brand-tag{font:15px monospace;letter-spacing:2.5px;color:#fff;margin-left:6px}.eyebrow-mobile{display:none}@media(max-width:900px){.brand-tag{display:none}.eyebrow-mobile{display:block}}

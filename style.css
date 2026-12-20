@@ -160,5 +160,5 @@ a.note{display:inline-block}a.note:hover{color:#ffe736}
 @media(max-width:700px){.br-desk{display:none}}
 
 /* The bar with the logo and the menu stays at the top while the page scrolls (Gianni, 20 Dec 2026): it starts under the
-   black strip and, once the strip has scrolled away, sits at the very top with a dark background so the menu stays readable. */
-header{position:fixed;transition:background .2s}header.stuck{background:#111116;border-bottom-color:#ffffff40}
+   black strip and, once the strip has scrolled away, sits at the very top with a dark background that fades out towards the bottom (asked by Gianni), so the menu stays readable. */
+header{position:fixed;transition:background .2s}header.stuck{background:linear-gradient(180deg,#111116 0%,#111116 55%,#111116d9 100%);border-bottom-color:transparent}header.stuck:after{content:"";position:absolute;left:0;top:100%;width:100%;height:46px;pointer-events:none;background:linear-gradient(180deg,#111116d9 0%,#11111680 45%,#11111600 100%)}

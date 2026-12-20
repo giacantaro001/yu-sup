@@ -1,5 +1,5 @@
 {
- "version": "2026-11-26",
+ "version": "2026-12-20",
  "source": "Single source for the YÜ SUP website and app FAQs",
  "faqs": [
   {
@@ -28,11 +28,11 @@
    "id": "q12",
    "en": {
     "q": "How do I collect the board?",
-    "a": "It depends on the station, and the app tells you which one it is. At a smart rack you unlock the padlock with the app and take the kit on your own. At a staffed station look for the YÜ SUP check-out sign and show the QR code of your booking: the staff scan it and hand you your board, with its number. Either way you complete a short safety briefing in the app first."
+    "a": "It depends on the station, and the app tells you which one it is. At a smart rack you unlock the padlock with the app, take the kit on your own and lock the padlock back onto the rack before you go. At a staffed station look for the YÜ SUP check-out sign and show the QR code of your booking: the staff scan it and hand you your board, with its number. Either way you complete a short safety briefing in the app first."
    },
    "it": {
     "q": "Come ritiro la tavola?",
-    "a": "Dipende dalla postazione, e l’app ti dice quale è. Alla rastrelliera automatizzata sblocchi il lucchetto con l’app e prendi il kit da solo. Nelle postazioni con lo staff cerca il cartello YÜ SUP check-out e mostra il QR della prenotazione: lo staff lo scansiona e ti consegna la tua tavola, con il suo numero. In entrambi i casi prima fai un breve briefing di sicurezza in app."
+    "a": "Dipende dalla postazione, e l’app ti dice quale è. Alla rastrelliera automatizzata sblocchi il lucchetto con l’app, prendi il kit da solo e richiudi il lucchetto sulla rastrelliera prima di andare via. Nelle postazioni con lo staff cerca il cartello YÜ SUP check-out e mostra il QR della prenotazione: lo staff lo scansiona e ti consegna la tua tavola, con il suo numero. In entrambi i casi prima fai un breve briefing di sicurezza in app."
    }
   },
   {
@@ -61,22 +61,22 @@
    "id": "q4",
    "en": {
     "q": "How much does it cost and when do I pay?",
-    "a": "The price is shown before you pay. When you book, the amount is only held on your card; it is charged when you collect the board. A confirmed booking keeps its price even if prices later change."
+    "a": "The price is shown before you pay. When you book, the amount is only held on your card; it is charged when you collect the board. If you neither collect the board nor cancel, the whole booking is charged 2 minutes after the start time. A confirmed booking keeps its price even if prices later change."
    },
    "it": {
     "q": "Quanto costa e quando pago?",
-    "a": "Il prezzo è mostrato prima di pagare. Quando prenoti, l’importo viene solo bloccato sulla carta e addebitato quando ritiri la tavola. Una prenotazione confermata mantiene il suo prezzo anche se le tariffe cambiano."
+    "a": "Il prezzo è mostrato prima di pagare. Quando prenoti, l’importo viene solo bloccato sulla carta e addebitato quando ritiri la tavola. Se non ritiri la tavola e non annulli, l’intera prenotazione viene addebitata 2 minuti dopo l’orario di inizio. Una prenotazione confermata mantiene il suo prezzo anche se le tariffe cambiano."
    }
   },
   {
    "id": "q5",
    "en": {
     "q": "Is there a deposit?",
-    "a": "No. You pay only the rental fee. Your card is saved securely with Stripe and charged again only if the kit is returned late (the 1-hour price for each started hour) or is damaged, missing or not returned (up to €200, assessed by our team from the return photo or the staff report). Extra charges never exceed €200 in total and the reason is shown in your rental and by email."
+    "a": "No. You pay only the rental fee. Your card is saved securely with Stripe and charged again only if the kit is returned late (after 10 minutes of tolerance, the 1-hour price for each started hour) or is damaged, missing or not returned (up to €300, assessed from the return photo or the staff report). Extra charges never exceed €300 in total and the reason is shown in your rental and by email."
    },
    "it": {
     "q": "C’è un deposito?",
-    "a": "No. Paghi solo il noleggio. La carta viene salvata in modo sicuro con Stripe e addebitata di nuovo solo in caso di riconsegna in ritardo (il prezzo di 1 ora per ogni ora iniziata) o di kit danneggiato, mancante o non restituito (fino a 200 €, valutato dal nostro team in base alla foto del reso o alla segnalazione dello staff). Gli addebiti extra non superano mai 200 € in totale e il motivo è indicato nel noleggio e via email."
+    "a": "No. Paghi solo il noleggio. La carta viene salvata in modo sicuro con Stripe e addebitata di nuovo solo in caso di riconsegna in ritardo (dopo 10 minuti di tolleranza, il prezzo di 1 ora per ogni ora iniziata) o di kit danneggiato, mancante o non restituito (fino a 300 €, valutato in base alla foto del reso o alla segnalazione dello staff). Gli addebiti extra non superano mai 300 € in totale e il motivo è indicato nel noleggio e via email."
    }
   },
   {
@@ -94,22 +94,22 @@
    "id": "q8",
    "en": {
     "q": "Can I cancel? Do I get a refund?",
-    "a": "Yes. You can cancel free of charge from My rentals until you collect the board. If the amount was only held on your card, the hold is released straight away; if it had already been charged, you get a full refund (your bank may take a few days to show it). Once you have collected the board the rental can no longer be cancelled."
+    "a": "Yes. You can cancel free of charge from My rentals up to one hour before the start time (for a booking made in the last hour, within 10 minutes of paying): the hold on your card is released straight away. In the last hour before the start you pay one hour of rental, whatever duration you booked. If you neither collect the board nor cancel, the whole booking is charged, and the board is kept for you until 30 minutes before the booked end: after that it can no longer be collected. Bookings cancelled because of a red flag, or by the lido or YÜ SUP, are never charged. Once you have collected the board the rental can no longer be cancelled."
    },
    "it": {
     "q": "Posso annullare? Vengo rimborsato?",
-    "a": "Sì. Puoi annullare gratis da I miei noleggi finché non hai ritirato la tavola. Se l’importo era solo bloccato sulla carta, il blocco viene rilasciato subito; se era già stato addebitato, ti rimborsiamo l’intero importo (la banca può impiegare qualche giorno a mostrarlo). Dopo il ritiro il noleggio non si può più annullare."
+    "a": "Sì. Puoi annullare gratis da I miei noleggi fino a un’ora prima dell’orario di inizio (per una prenotazione fatta nell’ultima ora, entro 10 minuti dal pagamento): il blocco sulla carta viene rilasciato subito. Nell’ultima ora prima dell’inizio paghi un’ora di noleggio, qualunque durata tu abbia prenotato. Se non ritiri la tavola e non annulli, l’intera prenotazione viene addebitata e la tavola resta a tua disposizione fino a 30 minuti prima della fine prenotata: dopo non si può più ritirare. Le prenotazioni annullate per bandiera rossa, dal lido o da YÜ SUP non vengono mai addebitate. Dopo il ritiro il noleggio non si può più annullare."
    }
   },
   {
    "id": "q13",
    "en": {
     "q": "Can I change the time or stay out longer?",
-    "a": "To change the day or time, cancel the booking (it is free) and book again. While you are on the water you can extend from the app by 1 hour, 2 hours or until closing: the extra time costs the 1-hour price for each started hour."
+    "a": "You can move a paid booking to another time once, free of charge and at the price already paid, up to one hour before the start: open the booking and tap Change the time. While you are on the water you can extend from the app by 1 hour, 2 hours or until closing: the extra time costs the 1-hour price for each started hour."
    },
    "it": {
     "q": "Posso cambiare orario o restare in acqua di più?",
-    "a": "Per cambiare giorno o orario annulla la prenotazione (è gratis) e prenota di nuovo. Quando sei in acqua puoi prolungare dall’app di 1 ora, 2 ore o fino alla chiusura: il tempo in più costa il prezzo di 1 ora per ogni ora iniziata."
+    "a": "Puoi spostare una prenotazione pagata a un altro orario una sola volta, gratis e al prezzo già pagato, fino a un’ora prima dell’inizio: apri la prenotazione e tocca Cambia orario. Quando sei in acqua puoi prolungare dall’app di 1 ora, 2 ore o fino alla chiusura: il tempo in più costa il prezzo di 1 ora per ogni ora iniziata."
    }
   },
   {
@@ -138,22 +138,44 @@
    "id": "q9",
    "en": {
     "q": "Where do I return the kit?",
-    "a": "At a smart rack, put the complete kit back in the assigned compartment, follow the return steps and wait for confirmation: closing a door alone does not confirm a complete return. At a staffed station, bring the kit back to the staff at the same point by the return time: they scan the same QR code to confirm the return."
+    "a": "At a smart rack, put the board and the whole kit back in the assigned place, pass the padlock through the ring on the rack and the ring on the board, close it and take the photo the app asks for, then wait for the confirmation: closing the padlock alone does not confirm a complete return. At a staffed station, bring the kit back to the staff at the same point by the return time: they scan the same QR code to confirm the return."
    },
    "it": {
     "q": "Dove restituisco il kit?",
-    "a": "Alla rastrelliera automatizzata rimetti il kit completo nel vano assegnato, segui i passaggi e attendi la conferma: chiudere la porta da solo non conferma un reso completo. Nelle postazioni con lo staff riporta il kit allo staff, nello stesso punto, entro l’orario di riconsegna: lo staff scansiona lo stesso QR per confermare il rientro."
+    "a": "Alla rastrelliera automatizzata rimetti la tavola e tutto il kit nel posto assegnato, passa il lucchetto nell’anello della rastrelliera e nell’anello della tavola, chiudilo e scatta la foto che l’app ti chiede, poi attendi la conferma: chiudere il lucchetto da solo non conferma un reso completo. Nelle postazioni con lo staff riporta il kit allo staff, nello stesso punto, entro l’orario di riconsegna: lo staff scansiona lo stesso QR per confermare il rientro."
    }
   },
   {
    "id": "q15",
    "en": {
-    "q": "Can I contact the lido before I arrive?",
-    "a": "Yes, after booking, at lidi where the staff hand you the board: open your booking and tap Chat with the lido. Ask what time to come or where to find the staff; the lido sees only your booking number until you collect the board. Before booking and at self-service racks, write to YÜ SUP support."
+    "q": "Can I contact the lido?",
+    "a": "Where your booking shows Chat with the operator, you can write to the lido directly: for tours and lessons, and at lidi that rent their own boards. Elsewhere write to YÜ SUP support from the app: if the question is for the lido, we pass it on and the lido answers you in your booking. The lido does not see your name or details until you collect the board."
    },
    "it": {
-    "q": "Posso contattare il lido prima di arrivare?",
-    "a": "Sì, dopo la prenotazione, nei lidi dove lo staff ti consegna la tavola: apri la prenotazione e tocca Chat con il lido. Chiedi a che ora venire o dove trovare lo staff; il lido vede solo il numero della prenotazione finché non ritiri la tavola. Prima di prenotare e alle rastrelliere self-service scrivi all’Assistenza YÜ SUP."
+    "q": "Posso contattare il lido?",
+    "a": "Dove nella prenotazione compare Chat con il gestore, puoi scrivere direttamente al lido: per tour e lezioni e nei lidi che noleggiano le proprie tavole. Altrove scrivi all’Assistenza YÜ SUP dall’app: se la domanda è per il lido, gliela passiamo noi e il lido ti risponde nella tua prenotazione. Il lido non vede il tuo nome né i tuoi dati finché non ritiri la tavola."
+   }
+  },
+  {
+   "id": "q16",
+   "en": {
+    "q": "Can I use my account on more than one phone?",
+    "a": "On one phone at a time. When you sign in on another phone, the app asks you first and then signs you out of the other one."
+   },
+   "it": {
+    "q": "Posso usare il mio account su più telefoni?",
+    "a": "Su un telefono alla volta. Quando accedi da un altro telefono, l’app te lo chiede prima e poi ti fa uscire dall’altro."
+   }
+  },
+  {
+   "id": "q17",
+   "en": {
+    "q": "Are there tours and lessons?",
+    "a": "Some lidi offer SUP tours and lessons: you find them in the app at their station and book them like a rental. They can be cancelled free of charge up to 24 hours before the start; after that you can write to the centre from your booking to ask for another date."
+   },
+   "it": {
+    "q": "Ci sono tour e lezioni?",
+    "a": "Alcuni lidi offrono tour e lezioni di SUP: li trovi nell’app nella loro postazione e li prenoti come un noleggio. Si possono annullare gratis fino a 24 ore prima dell’inizio; dopo puoi scrivere al centro dalla prenotazione per chiedere un’altra data."
    }
   },
   {

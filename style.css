@@ -161,7 +161,7 @@ a.note{display:inline-block}a.note:hover{color:#ffe736}
 
 /* The bar with the logo and the menu stays at the top while the page scrolls (Gianni, 20 Dec 2026): it starts under the
    black strip and, once the strip has scrolled away, sits at the very top with a slightly transparent grey background over the whole bar (asked by Gianni); the blur keeps the menu readable. */
-header{position:fixed;transition:background .2s}header.stuck{background:rgba(44,46,52,.12);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom-color:#ffffff30}
+header{position:fixed;transition:background .2s}header.stuck{background:rgba(44,46,52,.04);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);border-bottom-color:transparent;text-shadow:0 1px 3px rgba(0,0,0,.6)}header.stuck .ig img{filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
 
 /* No wave sign next to the logo in the top bar (asked by Gianni, 20 Dec 2026). The footer keeps it. */
 header .brand i{display:none}
@@ -170,3 +170,8 @@ header .brand i{display:none}
    Instagram's brand pack (sent by Gianni), unchanged; their rules: at least 29px, clear space of half its size. */
 .controls .ig{display:flex;align-items:center}.controls .ig img{display:block;width:30px;height:30px}
 @media(max-width:800px){.controls{gap:18px}}
+
+/* On a computer the Instagram sign and the language come before «Discover» (asked by Gianni, 20 Dec 2026). */
+@media(min-width:801px){header .controls{order:2;margin-left:auto}header nav{order:3;margin-left:0}}
+/* The bar is almost invisible now: a soft shadow keeps the logo, the signs and the words readable over light sections. */
+@media(max-width:800px){header.stuck nav{text-shadow:none}}

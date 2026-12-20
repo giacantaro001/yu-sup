@@ -161,7 +161,11 @@ a.note{display:inline-block}a.note:hover{color:#ffe736}
 
 /* The bar with the logo and the menu stays at the top while the page scrolls (Gianni, 20 Dec 2026): it starts under the
    black strip and, once the strip has scrolled away, sits at the very top with a slightly transparent grey background over the whole bar (asked by Gianni); the blur keeps the menu readable. */
-header{position:fixed;transition:background .2s}header.stuck{background:rgba(44,46,52,.3);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom-color:#ffffff30}
+header{position:fixed;transition:background .2s}header.stuck{background:rgba(44,46,52,.2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom-color:#ffffff30}
 
 /* No wave sign next to the logo in the top bar (asked by Gianni, 20 Dec 2026). The footer keeps it. */
 header .brand i{display:none}
+
+/* Link to the Instagram page in the top bar (asked by Gianni, 20 Dec 2026). */
+.controls .ig{color:#fff;font-size:13px;font-weight:bold;text-decoration:none;letter-spacing:.3px}.controls .ig:hover{color:#ffe736}
+@media(max-width:800px){.controls{gap:16px}.controls .ig{font-size:12px}}

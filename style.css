@@ -166,6 +166,7 @@ header{position:fixed;transition:background .2s}header.stuck{background:rgba(44,
 /* No wave sign next to the logo in the top bar (asked by Gianni, 20 Dec 2026). The footer keeps it. */
 header .brand i{display:none}
 
-/* Link to the Instagram page in the top bar (asked by Gianni, 20 Dec 2026). */
-.controls .ig{color:#fff;display:flex;align-items:center;text-decoration:none}.controls .ig:hover{color:#ffe736}
+/* Link to the Instagram page in the top bar (asked by Gianni, 20 Dec 2026). The glyph is the official white file from
+   Instagram's brand pack (sent by Gianni), unchanged; their rules: at least 29px, clear space of half its size. */
+.controls .ig{display:flex;align-items:center}.controls .ig img{display:block;width:30px;height:30px}
 @media(max-width:800px){.controls{gap:18px}}

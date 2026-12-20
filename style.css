@@ -158,3 +158,15 @@ a.note{display:inline-block}a.note:hover{color:#ffe736}
 @media(min-width:801px){nav{font-size:15.5px}nav .dd-btn{font-size:15.5px}#lang{font-size:15px}}@media(max-width:600px){.section-label.split{font-size:10px;letter-spacing:.5px}}
 .story-grid p{font-size:19px;line-height:1.6}@media(max-width:700px){.story-grid p{font-size:17px}}
 @media(max-width:700px){.br-desk{display:none}}
+
+/* The bar with the logo and the menu stays at the top while the page scrolls (Gianni, 20 Dec 2026): it starts under the
+   black strip and, once the strip has scrolled away, sits at the very top with a slightly transparent grey background over the whole bar (asked by Gianni); the blur keeps the menu readable. */
+header{position:fixed;transition:background .2s}header.stuck{background:rgba(44,46,52,.12);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom-color:#ffffff30}
+
+/* No wave sign next to the logo in the top bar (asked by Gianni, 20 Dec 2026). The footer keeps it. */
+header .brand i{display:none}
+
+/* Link to the Instagram page in the top bar (asked by Gianni, 20 Dec 2026). The glyph is the official white file from
+   Instagram's brand pack (sent by Gianni), unchanged; their rules: at least 29px, clear space of half its size. */
+.controls .ig{display:flex;align-items:center}.controls .ig img{display:block;width:30px;height:30px}
+@media(max-width:800px){.controls{gap:18px}}

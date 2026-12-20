@@ -167,5 +167,5 @@ header{position:fixed;transition:background .2s}header.stuck{background:rgba(44,
 header .brand i{display:none}
 
 /* Link to the Instagram page in the top bar (asked by Gianni, 20 Dec 2026). */
-.controls .ig{color:#fff;font-size:13px;font-weight:bold;text-decoration:none;letter-spacing:.3px}.controls .ig:hover{color:#ffe736}
-@media(max-width:800px){.controls{gap:16px}.controls .ig{font-size:12px}}
+.controls .ig{color:#fff;display:flex;align-items:center;text-decoration:none}.controls .ig:hover{color:#ffe736}
+@media(max-width:800px){.controls{gap:18px}}

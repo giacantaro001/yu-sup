@@ -18,7 +18,7 @@
       return `<details id="faq-${esc(f.id)}"${open.includes('faq-' + f.id) ? ' open' : ''}><summary>${esc(t.q)}<i aria-hidden="true"></i></summary><p>${esc(t.a)}</p></details>`;
     }).join('');
   }
-  fetch('./faq.json', { cache: 'no-cache' })
+  fetch('/faq.json', { cache: 'no-cache' })
     .then(r => r.ok ? r.json() : Promise.reject())
     .then(d => { faqs = d.faqs; })
     .catch(() => { faqs = null; })

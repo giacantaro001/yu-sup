@@ -35,3 +35,6 @@ First check the GitHub Pages address. Connecting yusup.co.uk is a separate step 
 This is a static marketing website, not a rental booking/payment system. The source version was visually checked on desktop, and its language switch and internal links were tested. The export was checked for missing local assets and root-relative paths. This ZIP has not been deployed to your GitHub account.
 
 GitHub guide: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+## Italian pages
+`it/index.html` and `it/partners.html` are generated from the English pages (their `data-it` texts). After changing `index.html` or `partners.html`, run `python3 gen_it.py` (needs `pip install beautifulsoup4`) and commit the `it/` folder too.
